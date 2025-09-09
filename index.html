@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Chá de Panela - Vinicius & Andrya</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Great+Vibes&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+body { 
+  font-family: 'Fredoka One', cursive; 
+  background:#ddd4c1; 
+  margin:0; 
+  padding:0; 
+  display:flex; 
+  flex-direction:column; 
+  align-items:center; 
+}
+
+header { 
+  text-align:center; 
+  padding:20px; 
+  background:#c7b99e; 
+  width:100%; 
+}
+header img { 
+  width:120px; 
+  height:120px; 
+  border-radius:50%; 
+  object-fit:cover; 
+  margin-bottom:10px; 
+}
+header h1 { 
+  font-family:'Pacifico', cursive; 
+  margin:5px 0; 
+  font-size:3em; 
+  color:#3b2f24; 
+}
+header h2 { 
+  font-family:'Great Vibes', cursive; 
+  margin:0; 
+  font-size:1.8em; 
+  color:#5a4633; 
+}
+
+.tabs { 
+  display:flex; 
+  justify-content:center; 
+  flex-wrap:wrap; 
+  margin-top:10px; 
+}
+
+.tab-button { 
+  padding:10px 15px; 
+  margin:5px; 
+  border-radius:10px; 
+  border:none; 
+  cursor:pointer; 
+  transition:0.3s; 
+  color:#fff;
+}
+
+/* Cores individuais das abas */
+.tab-button[data-tab="cozinha"] { background:#FFB347; }
+.tab-button[data-tab="quarto"] { background:#A1C181; }
+.tab-button[data-tab="sala"] { background:#6A89CC; }
+.tab-button[data-tab="banheiro"] { background:#F78181; }
+
+.tab-button.active { 
+  filter: brightness(0.85); 
+}
+.tab-button:hover { 
+  filter: brightness(0.9); 
+}
+
+.tab-content { 
+  display:none; 
+  background:#fff; 
+  border-radius:15px; 
+  padding:20px; 
+  margin:10px; 
+  max-width:1000px; 
+  width:90%; 
+  box-shadow:0 2px 5px rgba(0,0,0,0.1); 
+}
+.tab-content.active { display:block; }
+
+ul { list-style:none; padding:0; }
+li { 
+  background:#f7f1e4; 
+  margin:8px 0; 
+  padding:10px; 
+  border-radius:10px; 
+  cursor:pointer; 
+  transition:0.2s; 
+}
+li:hover { background:#e0d7c5; }
+
+.carrinho { 
+  background:#fff; 
+  border-radius:15px; 
+  padding:20px; 
+  margin:10px; 
+  box-shadow:0 2px 5px rgba(0,0,0,0.1); 
+  width:90%; 
+  max-width:300px; 
+  margin-bottom:20px; 
+}
+input[type="text"], input[type="tel"] { 
+  width:90%; 
+  padding:5px; 
+  margin:5px 0; 
+  border-radius:8px; 
+  border:1px solid #ccc; 
+}
+button { 
+  padding:5px 10px; 
+  border:none; 
+  border-radius:8px; 
+  background:#3b2f24; 
+  color:#fff; 
+  cursor:pointer; 
+}
+button:hover { background:#5a4633; }
+
+.instrucoes { 
+  background:#fff; 
+  border-radius:15px; 
+  padding:15px; 
+  margin:10px; 
+  max-width:1000px; 
+  font-family:'Fredoka One', cursive; 
+}
+</style>
+</head>
+<body>
+
+<header>
+<img src="foto.png" alt="Vinicius & Andrya">
+<h1>Chá de Panela</h1>
+<h2>Vinicius & Andrya</h2>
+</header>
+
+<div class="instrucoes">
+<p>🎉 Selecione a categoria de presentes, escolha o que deseja reservar e confirme sua presença.</p>
+<p>📅 Data: 11/10 | 🕖 Horário: a partir das 19h | 📍 Local: SINTEEP</p>
+</div>
+
+<div class="tabs">
+<button class="tab-button active" data-tab="cozinha">Cozinha</button>
+<button class="tab-button" data-tab="quarto">Quarto</button>
+<button class="tab-button" data-tab="sala">Sala</button>
+<button class="tab-button" data-tab="banheiro">Banheiro</button>
+</div>
+
+<!-- Conteúdos das abas -->
+<div id="cozinha" class="tab-content active">
+<ul>
+<li>Jogo de talheres</li>
+<li>Liquidificador</li>
+<li>Batedeira</li>
+<li>Sanduicheira</li>
+<li>AirFryer</li>
+<li>Panela Elétrica</li>
+<li>Jogo de jantar</li>
+<li>Travessas</li>
+<li>Potes diversos</li>
+<li>Jogo de café</li>
+<li>Jogo de copos</li>
+<li>Jogo de taças</li>
+<li>Jarras de suco ou água</li>
+<li>Panela de pressão</li>
+<li>Jogo de pratos</li>
+<li>Jogo de panelas antiaderente</li>
+<li>Faqueiro</li>
+<li>Panos de prato</li>
+<li>Jogo americano ou toalhas de mesa</li>
+<li>Jogo de colheres para servir</li>
+<li>Triturador</li>
+<li>Porta Temperos</li>
+<li>Tábua de carne de silicone</li>
+<li>Fruteira</li>
+<li>Escorredor de louça</li>
+<li>Jogo de xícara</li>
+<li>Boleira de vidro</li>
+</ul>
+</div>
+
+<div id="quarto" class="tab-content">
+<ul>
+<li>Jogo de cama</li>
+<li>Jogo de lençóis</li>
+<li>Edredom</li>
+<li>Jogo tapete QUARTO</li>
+<li>Cabides</li>
+<li>Ferro de Passar</li>
+</ul>
+</div>
+
+<div id="sala" class="tab-content">
+<ul>
+<li>Cortina</li>
+<li>Ventilador</li>
+<li>Jogo de Tapete SALA</li>
+<li>Vasos decorativos</li>
+</ul>
+</div>
+
+<div id="banheiro" class="tab-content">
+<ul>
+<li>Jogo de toalhas</li>
+<li>Jogo de tapetes</li>
+<li>Cesto de roupa</li>
+<li>Kit de banheiro</li>
+</ul>
+</div>
+
+<div class="carrinho">
+<h3>🛒 Carrinho</h3>
+<ul id="carrinho-itens"></ul>
+<input type="text" id="nome" placeholder="Seu nome"><br>
+<input type="tel" id="telefone" placeholder="Telefone"><br>
+<button id="confirmar">Confirmar Presença</button>
+<p id="mensagem" style="color:green; display:none;"></p>
+</div>
+
+<script>
+// Alternar abas
+const tabs = document.querySelectorAll('.tab-button');
+const contents = document.querySelectorAll('.tab-content');
+
+tabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    tabs.forEach(b => b.classList.remove('active'));
+    tab.classList.add('active');
+    const target = tab.dataset.tab;
+    contents.forEach(c => c.classList.remove('active'));
+    document.getElementById(target).classList.add('active');
+  });
+});
+
+// Carrinho
+const carrinhoUL = document.getElementById('carrinho-itens');
+const confirmarBtn = document.getElementById('confirmar');
+const nomeInput = document.getElementById('nome');
+const telefoneInput = document.getElementById('telefone');
+const mensagem = document.getElementById('mensagem');
+let carrinho = [];
+
+document.querySelectorAll('.tab-content li').forEach(li=>{
+  li.addEventListener('click', ()=>{
+    const presente = li.textContent;
+    if(!carrinho.find(i=>i.presente===presente)){
+      carrinho.push({presente, quantidade:1});
+      const liCarrinho = document.createElement('li');
+      liCarrinho.textContent = presente;
+      carrinhoUL.appendChild(liCarrinho);
+      li.style.display='none';
+    }
+  });
+});
+
+// Aqui você pode adicionar a lógica fetch para enviar ao SCRIPT_URL
+</script>
+
+</body>
+</html>
